@@ -1,0 +1,20 @@
+# Data folders
+data/raw/*
+data/interim/*
+data/processed/*
+
+# Power BI temp
+*.pbix.lock
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+__pycache__/
+
+# Environment files
+.env
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
